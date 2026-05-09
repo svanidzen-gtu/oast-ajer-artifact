@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Operator-Aware Layout Selection for Exact Segment Trees Under Nonuniform Merge Costs"
+message: "If you use this artifact, please cite the associated manuscript and this software artifact."
+type: software
+authors:
+  - family-names: Svanidze
+    given-names: Nikoloz
+    affiliation: Georgian Technical University
+repository-code: "https://github.com/svanidzen-gtu/oast-ajer-artifact"
+url: "https://github.com/svanidzen-gtu/oast-ajer-artifact"
+version: "0.1.0"
+date-released: "2026-05-09"
+keywords:
+  - segment tree
+  - range queries
+  - monoids
+  - learned layout selection
+  - workload-aware optimization
+  - nonuniform merge cost
